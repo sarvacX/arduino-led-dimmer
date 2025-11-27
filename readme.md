@@ -119,7 +119,7 @@ void loop() {
 ```
 
 ### 🎬 Demo / Result  
-[▶️ Watch Demo Video](videos/output 1.mp4)
+[▶️ Watch Demo Video](videos/output1.mp4)
 
 ## 🧩 Challenges and Learning
 
